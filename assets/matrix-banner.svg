@@ -40,7 +40,7 @@
   <rect width="1200" height="300" fill="url(#grid)"/>
   <rect x="14" y="14" width="1172" height="272" fill="none" stroke="#00ff41" stroke-width="2"/>
   <path d="M14 44 V14 H44 M1156 14 H1186 V44 M1186 256 V286 H1156 M44 286 H14 V256" stroke="#00ff41" stroke-width="5" fill="none"/>
-  <text x="60" y="80" font-family="monospace" font-size="19" fill="#00ff41" opacity="0.9">&gt; MINGCHIKUO // PROJECT ARCHIVE</text>
+  <text x="60" y="80" font-family="monospace" font-size="19" fill="#00ff41" opacity="0.9">&gt; MING-CHI, KUO (Mitchell) // PROJECT ARCHIVE</text>
   <text x="60" y="140" font-family="monospace" font-size="40" font-weight="bold" fill="#00ff41" filter="url(#glow)" letter-spacing="2">MULTI-DOMAIN IMAGE</text>
   <text x="60" y="194" font-family="monospace" font-size="40" font-weight="bold" fill="#00ff41" filter="url(#glow)" letter-spacing="2">STANDARDIZATION</text>
   <text x="60" y="256" font-family="monospace" font-size="17" fill="#7dff9e">ALL YOU NEED IS STANDARDIZATION</text>
